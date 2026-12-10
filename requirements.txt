@@ -1,0 +1,9 @@
+opencv-python
+mediapipe==0.10.14
+numpy
+# Windows only (volume control):
+pycaw; platform_system == "Windows"
+comtypes; platform_system == "Windows"
+# macOS only (native volume HUD pop-out):
+pyobjc-framework-Cocoa; platform_system == "Darwin"
+pyobjc-framework-Quartz; platform_system == "Darwin"
